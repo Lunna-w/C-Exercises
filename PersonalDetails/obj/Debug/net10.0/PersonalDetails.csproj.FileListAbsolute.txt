@@ -1,0 +1,14 @@
+C:\SQLite\Week1\Code\PersonalDetails\bin\Debug\net10.0\PersonalDetails.exe
+C:\SQLite\Week1\Code\PersonalDetails\bin\Debug\net10.0\PersonalDetails.deps.json
+C:\SQLite\Week1\Code\PersonalDetails\bin\Debug\net10.0\PersonalDetails.runtimeconfig.json
+C:\SQLite\Week1\Code\PersonalDetails\bin\Debug\net10.0\PersonalDetails.dll
+C:\SQLite\Week1\Code\PersonalDetails\bin\Debug\net10.0\PersonalDetails.pdb
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\PersonalDetails.GeneratedMSBuildEditorConfig.editorconfig
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\PersonalDetails.AssemblyInfoInputs.cache
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\PersonalDetails.AssemblyInfo.cs
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\PersonalDetails.csproj.CoreCompileInputs.cache
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\PersonalDetails.dll
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\refint\PersonalDetails.dll
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\PersonalDetails.pdb
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\PersonalDetails.genruntimeconfig.cache
+C:\SQLite\Week1\Code\PersonalDetails\obj\Debug\net10.0\ref\PersonalDetails.dll

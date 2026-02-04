@@ -1,0 +1,14 @@
+C:\Users\B00930227\Week1\Code\TodaysDate\bin\Debug\net9.0\TodaysDate.exe
+C:\Users\B00930227\Week1\Code\TodaysDate\bin\Debug\net9.0\TodaysDate.deps.json
+C:\Users\B00930227\Week1\Code\TodaysDate\bin\Debug\net9.0\TodaysDate.runtimeconfig.json
+C:\Users\B00930227\Week1\Code\TodaysDate\bin\Debug\net9.0\TodaysDate.dll
+C:\Users\B00930227\Week1\Code\TodaysDate\bin\Debug\net9.0\TodaysDate.pdb
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\TodaysDate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\TodaysDate.AssemblyInfoInputs.cache
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\TodaysDate.AssemblyInfo.cs
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\TodaysDate.csproj.CoreCompileInputs.cache
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\TodaysDate.dll
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\refint\TodaysDate.dll
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\TodaysDate.pdb
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\TodaysDate.genruntimeconfig.cache
+C:\Users\B00930227\Week1\Code\TodaysDate\obj\Debug\net9.0\ref\TodaysDate.dll
